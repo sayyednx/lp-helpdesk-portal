@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="LP Helpdesk Portal architecture" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>LP Helpdesk Portal architecture</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A93A3"/></marker></defs>
+<rect width="1000" height="700" rx="16" fill="#F7F8FA"/>
+<text x="40" y="48" font-size="22" font-weight="700" fill="#153665" text-anchor="start">LP Helpdesk Portal: how it fits together</text>
+<text x="40" y="74" font-size="14" font-weight="400" fill="#5B6475" text-anchor="start">Every ticket is saved first, then emailed to the team inbox an admin picked.</text>
+<rect x="40" y="130" width="170" height="72" rx="12" fill="#FFFFFF" stroke="#D3D8E0" stroke-width="1.5"/>
+<text x="125.0" y="161.5" font-size="16" font-weight="600" fill="#153665" text-anchor="middle">Employee</text>
+<text x="125.0" y="183.5" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">files &amp; tracks tickets</text>
+<rect x="40" y="244" width="170" height="72" rx="12" fill="#FFFFFF" stroke="#D3D8E0" stroke-width="1.5"/>
+<text x="125.0" y="266.0" font-size="16" font-weight="600" fill="#153665" text-anchor="middle">Admin</text>
+<text x="125.0" y="288.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">/admin pages only</text>
+<text x="125.0" y="307.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">routes &amp; answers</text>
+<rect x="290" y="172" width="240" height="102" rx="12" fill="#FFF4EA" stroke="#E8862E" stroke-width="2.5"/>
+<text x="410.0" y="209.0" font-size="16" font-weight="600" fill="#153665" text-anchor="middle">Spring Boot app</text>
+<text x="410.0" y="231.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">Java 21 · Thymeleaf</text>
+<text x="410.0" y="250.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">Spring Security logins</text>
+<path d="M210 166 L250 166 L250 205 L286 205" fill="none" stroke="#8A93A3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M210 280 L250 280 L250 241 L286 241" fill="none" stroke="#8A93A3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="620" y="112" width="340" height="92" rx="12" fill="#FFFFFF" stroke="#D3D8E0" stroke-width="1.5"/>
+<text x="790.0" y="144.0" font-size="16" font-weight="600" fill="#153665" text-anchor="middle">MySQL database</text>
+<text x="790.0" y="166.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">users · tickets · comments</text>
+<text x="790.0" y="185.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">routing rules (team emails)</text>
+<rect x="620" y="244" width="340" height="72" rx="12" fill="#FFFFFF" stroke="#D3D8E0" stroke-width="1.5"/>
+<text x="790.0" y="275.5" font-size="16" font-weight="600" fill="#153665" text-anchor="middle">Email (SMTP)</text>
+<text x="790.0" y="297.5" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">Local: Mailpit test inbox</text>
+<path d="M530 223 L575 223 L575 158 L616 158" fill="none" stroke="#8A93A3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M530 223 L575 223 L575 280 L616 280" fill="none" stroke="#8A93A3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="620" y="372" width="164" height="46" rx="12" fill="#153665" stroke="#153665" stroke-width="1.5"/>
+<text x="702.0" y="400.0" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">IT Support</text>
+<rect x="796" y="372" width="164" height="46" rx="12" fill="#153665" stroke="#153665" stroke-width="1.5"/>
+<text x="878.0" y="400.0" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">HR</text>
+<rect x="620" y="428" width="164" height="46" rx="12" fill="#153665" stroke="#153665" stroke-width="1.5"/>
+<text x="702.0" y="456.0" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Payroll</text>
+<rect x="796" y="428" width="164" height="46" rx="12" fill="#153665" stroke="#153665" stroke-width="1.5"/>
+<text x="878.0" y="456.0" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Immigration</text>
+<path d="M790 316 L790 368" fill="none" stroke="#8A93A3" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="860" y="348" font-size="12.5" font-weight="400" fill="#5B6475" text-anchor="middle">to the team's inbox</text>
+<rect x="40" y="528" width="920" height="140" rx="16" fill="#FFFFFF" stroke="#153665" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="64" y="560" font-size="15" font-weight="600" fill="#153665" text-anchor="start">docker compose up --build starts three containers</text>
+<rect x="64" y="576" width="280" height="72" rx="12" fill="#EEF2F8" stroke="#C9D3E3" stroke-width="1.5"/>
+<text x="204.0" y="598.0" font-size="16" font-weight="600" fill="#153665" text-anchor="middle">app</text>
+<text x="204.0" y="620.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">the website</text>
+<text x="204.0" y="639.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">localhost:8080</text>
+<rect x="364" y="576" width="280" height="72" rx="12" fill="#EEF2F8" stroke="#C9D3E3" stroke-width="1.5"/>
+<text x="504.0" y="598.0" font-size="16" font-weight="600" fill="#153665" text-anchor="middle">db</text>
+<text x="504.0" y="620.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">MySQL 8.4</text>
+<text x="504.0" y="639.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">saves everything</text>
+<rect x="664" y="576" width="280" height="72" rx="12" fill="#EEF2F8" stroke="#C9D3E3" stroke-width="1.5"/>
+<text x="804.0" y="598.0" font-size="16" font-weight="600" fill="#153665" text-anchor="middle">mailpit</text>
+<text x="804.0" y="620.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">fake inbox</text>
+<text x="804.0" y="639.0" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="middle">localhost:8025</text>
+</svg>

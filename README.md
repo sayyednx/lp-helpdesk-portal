@@ -38,12 +38,7 @@ Think of it as a small version of a ServiceNow service portal, built from scratc
 
 ## How it fits together
 
-```
-Employee browser ──► Spring Boot app ──► MySQL (users, tickets, routing rules)
-                          │
-                          └──► SMTP (email) ──► team inbox (from Admin > Routing)
-Admin browser   ──► /admin/** (ADMIN role only)
-```
+![LP Helpdesk architecture: employees and admins use the Spring Boot app, which saves to MySQL and emails each ticket to the IT, HR, Payroll or Immigration inbox; Docker Compose runs the app, db and mailpit containers](docs/images/helpdesk-architecture.svg)
 
 ## Run it
 
